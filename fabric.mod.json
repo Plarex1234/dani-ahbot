@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "danismp_ahbot",
+  "version": "1.0.0",
+  "name": "DanisMP Client",
+  "description": "Modul-Menü mit AH-Bot, HUD und Fullbright für DanisMP.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["de.danismp.ahbot.AhBotClient", "de.danismp.ahbot.DanisClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
